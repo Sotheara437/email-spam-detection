@@ -1,0 +1,93 @@
+{
+  "model": "Linear SVM (LinearSVC)",
+  "vectorizer": "TF-IDF",
+  "target_labels": {
+    "0": "Ham",
+    "1": "Spam"
+  },
+  "selected_model_parameters": {
+    "dual": false,
+    "max_iter": 10000,
+    "random_state": 42
+  },
+  "selected_vectorizer_parameters": {
+    "lowercase": true,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "stop_words": null,
+    "min_df": 1,
+    "max_df": 1.0,
+    "max_features": null,
+    "use_idf": true,
+    "norm": "l2"
+  },
+  "resolved_model_parameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "loss": "squared_hinge",
+    "max_iter": 10000,
+    "multi_class": "ovr",
+    "penalty": "l2",
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "resolved_vectorizer_parameters": {
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "float64",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": null,
+    "min_df": 1,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": false,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "random_seed": 42,
+  "source_training_dataset": "C:\\Drive_D\\Year 4\\Fund. Machine Learning\\Project - Email Spam Detection\\Email_Spam_Detection\\data\\Processed\\train.csv",
+  "train_sha256": "14cf4db8a7423c8ad37786c223deff0724f5666dd1834ff42f46d663ba188b56",
+  "training_samples": 24080,
+  "class_distribution": {
+    "Ham": {
+      "count": 12448,
+      "percentage": 51.69435215946844
+    },
+    "Spam": {
+      "count": 11632,
+      "percentage": 48.30564784053156
+    }
+  },
+  "tfidf_features": 138922,
+  "actual_iterations": 8,
+  "training_duration_seconds": 4.827448499971069,
+  "python_version": "3.11.15",
+  "library_versions": {
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.3",
+    "joblib": "1.5.3"
+  },
+  "training_started_at_utc": "2026-11-22T13:48:36.888915+00:00",
+  "training_finished_at_utc": "2026-11-22T13:48:41.716393+00:00"
+}
