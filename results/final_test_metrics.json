@@ -1,0 +1,51 @@
+{
+  "model": "Linear SVM (LinearSVC)",
+  "vectorizer": "TF-IDF",
+  "test_samples": 6021,
+  "class_distribution": {
+    "Ham": {
+      "count": 3113,
+      "percentage": 51.70237502076067
+    },
+    "Spam": {
+      "count": 2908,
+      "percentage": 48.29762497923933
+    }
+  },
+  "classification_metrics": {
+    "Accuracy": 0.9911974755024082,
+    "Ham Precision": 0.9954663212435233,
+    "Ham Recall": 0.9874718920655317,
+    "Ham F1": 0.9914529914529915,
+    "Spam Precision": 0.9867030344357314,
+    "Spam Recall": 0.9951856946354883,
+    "Spam F1": 0.9909262112651943,
+    "Macro Precision": 0.9910846778396274,
+    "Macro Recall": 0.9913287933505099,
+    "Macro-F1": 0.9911896013590928,
+    "Weighted-F1": 0.9911985691334243
+  },
+  "confusion_counts": {
+    "TN": 3074,
+    "FP": 39,
+    "FN": 14,
+    "TP": 2894
+  },
+  "error_metrics": {
+    "FPR": 0.012528107934468359,
+    "FNR": 0.004814305364511692,
+    "Specificity": 0.9874718920655317,
+    "Sensitivity": 0.9951856946354883,
+    "Balanced Accuracy": 0.9913287933505099
+  },
+  "ROC-AUC": 0.9991654335039951,
+  "Average Precision": 0.9988641218074744,
+  "total_prediction_seconds": 0.9346124999574386,
+  "average_batch_prediction_ms_per_email": 0.15522546087982703,
+  "throughput_emails_per_second": 6442.242105978886,
+  "decision_score_seconds": 0.9855550999636762,
+  "model_size_mb": 4.232208,
+  "misclassified_emails": 53,
+  "misclassification_rate": 0.008802524497591762,
+  "evaluation_timestamp_utc": "2026-11-22T14:15:56.844410+00:00"
+}

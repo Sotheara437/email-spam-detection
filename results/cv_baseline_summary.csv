@@ -1,0 +1,25 @@
+Experiment,Model,Vectorizer,Spam Precision,Spam Recall,Spam F1,Accuracy,Macro-F1,Fit Time,Parameters
+Experiment 6,Linear SVM,TF-IDF,0.9846,0.9944,0.9895,0.9898,0.9898,2.4767,"Pipeline(steps=[('vectorizer', TfidfVectorizer()),
+                ('classifier',
+                 LinearSVC(dual=False, max_iter=10000, random_state=42))])"
+Experiment 1,Naive Bayes,BoW,0.9873,0.9868,0.9871,0.9875,0.9875,2.1117,"Pipeline(steps=[('vectorizer', CountVectorizer()),
+                ('classifier', MultinomialNB())])"
+Experiment 2,Naive Bayes,TF-IDF,0.9917,0.9808,0.9862,0.9868,0.9867,2.1401,"Pipeline(steps=[('vectorizer', TfidfVectorizer()),
+                ('classifier', MultinomialNB())])"
+Experiment 3,Logistic Regression,BoW,0.9803,0.9899,0.9850,0.9855,0.9855,4.4353,"Pipeline(steps=[('vectorizer', CountVectorizer()),
+                ('classifier',
+                 LogisticRegression(max_iter=1000, random_state=42,
+                                    solver='liblinear'))])"
+Experiment 4,Logistic Regression,TF-IDF,0.9723,0.9943,0.9832,0.9836,0.9835,2.4980,"Pipeline(steps=[('vectorizer', TfidfVectorizer()),
+                ('classifier',
+                 LogisticRegression(max_iter=1000, random_state=42,
+                                    solver='liblinear'))])"
+Experiment 8,Random Forest,TF-IDF,0.9800,0.9857,0.9829,0.9834,0.9834,33.8603,"Pipeline(steps=[('vectorizer', TfidfVectorizer()),
+                ('classifier',
+                 RandomForestClassifier(n_jobs=1, random_state=42))])"
+Experiment 5,Linear SVM,BoW,0.9804,0.9838,0.9821,0.9826,0.9826,6.0119,"Pipeline(steps=[('vectorizer', CountVectorizer()),
+                ('classifier',
+                 LinearSVC(dual=False, max_iter=10000, random_state=42))])"
+Experiment 7,Random Forest,BoW,0.9786,0.9847,0.9817,0.9822,0.9822,36.8581,"Pipeline(steps=[('vectorizer', CountVectorizer()),
+                ('classifier',
+                 RandomForestClassifier(n_jobs=1, random_state=42))])"

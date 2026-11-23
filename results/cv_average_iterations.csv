@@ -1,0 +1,9 @@
+Experiment,Model,Vectorizer,Average Actual Iterations,Standard Deviation,Tracking Status
+Experiment 1,Naive Bayes,BoW,,,Not applicable
+Experiment 2,Naive Bayes,TF-IDF,,,Not applicable
+Experiment 3,Logistic Regression,BoW,33.4000,12.3871,Available
+Experiment 4,Logistic Regression,TF-IDF,7.0000,0.0000,Available
+Experiment 5,Linear SVM,BoW,466.8000,181.4127,Available
+Experiment 6,Linear SVM,TF-IDF,8.6000,0.8000,Available
+Experiment 7,Random Forest,BoW,,,Not applicable
+Experiment 8,Random Forest,TF-IDF,,,Not applicable

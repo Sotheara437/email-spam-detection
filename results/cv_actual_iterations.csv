@@ -1,0 +1,41 @@
+Experiment,Model,Vectorizer,Fold,Actual Iterations,Average Actual Iterations,Standard Deviation,Tracking Status
+Experiment 1,Naive Bayes,BoW,1,,,,Not applicable
+Experiment 1,Naive Bayes,BoW,2,,,,Not applicable
+Experiment 1,Naive Bayes,BoW,3,,,,Not applicable
+Experiment 1,Naive Bayes,BoW,4,,,,Not applicable
+Experiment 1,Naive Bayes,BoW,5,,,,Not applicable
+Experiment 2,Naive Bayes,TF-IDF,1,,,,Not applicable
+Experiment 2,Naive Bayes,TF-IDF,2,,,,Not applicable
+Experiment 2,Naive Bayes,TF-IDF,3,,,,Not applicable
+Experiment 2,Naive Bayes,TF-IDF,4,,,,Not applicable
+Experiment 2,Naive Bayes,TF-IDF,5,,,,Not applicable
+Experiment 3,Logistic Regression,BoW,1,58.0000,33.4000,12.3871,Available
+Experiment 3,Logistic Regression,BoW,2,26.0000,33.4000,12.3871,Available
+Experiment 3,Logistic Regression,BoW,3,30.0000,33.4000,12.3871,Available
+Experiment 3,Logistic Regression,BoW,4,27.0000,33.4000,12.3871,Available
+Experiment 3,Logistic Regression,BoW,5,26.0000,33.4000,12.3871,Available
+Experiment 4,Logistic Regression,TF-IDF,1,7.0000,7.0000,0.0000,Available
+Experiment 4,Logistic Regression,TF-IDF,2,7.0000,7.0000,0.0000,Available
+Experiment 4,Logistic Regression,TF-IDF,3,7.0000,7.0000,0.0000,Available
+Experiment 4,Logistic Regression,TF-IDF,4,7.0000,7.0000,0.0000,Available
+Experiment 4,Logistic Regression,TF-IDF,5,7.0000,7.0000,0.0000,Available
+Experiment 5,Linear SVM,BoW,1,347.0000,466.8000,181.4127,Available
+Experiment 5,Linear SVM,BoW,2,346.0000,466.8000,181.4127,Available
+Experiment 5,Linear SVM,BoW,3,441.0000,466.8000,181.4127,Available
+Experiment 5,Linear SVM,BoW,4,823.0000,466.8000,181.4127,Available
+Experiment 5,Linear SVM,BoW,5,377.0000,466.8000,181.4127,Available
+Experiment 6,Linear SVM,TF-IDF,1,9.0000,8.6000,0.8000,Available
+Experiment 6,Linear SVM,TF-IDF,2,10.0000,8.6000,0.8000,Available
+Experiment 6,Linear SVM,TF-IDF,3,8.0000,8.6000,0.8000,Available
+Experiment 6,Linear SVM,TF-IDF,4,8.0000,8.6000,0.8000,Available
+Experiment 6,Linear SVM,TF-IDF,5,8.0000,8.6000,0.8000,Available
+Experiment 7,Random Forest,BoW,1,,,,Not applicable
+Experiment 7,Random Forest,BoW,2,,,,Not applicable
+Experiment 7,Random Forest,BoW,3,,,,Not applicable
+Experiment 7,Random Forest,BoW,4,,,,Not applicable
+Experiment 7,Random Forest,BoW,5,,,,Not applicable
+Experiment 8,Random Forest,TF-IDF,1,,,,Not applicable
+Experiment 8,Random Forest,TF-IDF,2,,,,Not applicable
+Experiment 8,Random Forest,TF-IDF,3,,,,Not applicable
+Experiment 8,Random Forest,TF-IDF,4,,,,Not applicable
+Experiment 8,Random Forest,TF-IDF,5,,,,Not applicable
