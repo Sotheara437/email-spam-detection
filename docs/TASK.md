@@ -6,13 +6,13 @@
 
 ## 1. Team
 
-| Member | Name | Main responsibility |
-| :--- | :--- | :--- |
-| Chhay | Chhay | Dataset collection, inspection, preprocessing and splitting |
-| Seaklang | Seaklang | Feature extraction, cross-validation setup, Naive Bayes and Logistic Regression experiments |
-| Sitharath | Sitharath | Linear SVM and Random Forest experiments, model comparison and selection |
-| Punleu | Punleu | Final model training, testing and error analysis |
-| Sotheara | Sotheara | Streamlit application, technical report and project integration |
+| Name | Main responsibility |
+| :--- | :--- |
+| Song KimleangChhay | Dataset collection, inspection, preprocessing and splitting |
+| Phon Seaklang | Feature extraction, cross-validation setup, Naive Bayes and Logistic Regression experiments |
+| Srey Sitharath | Linear SVM and Random Forest experiments, model comparison and selection |
+| Ty Punleu | Final model training, testing and error analysis |
+| Sam Sotheara | Streamlit application, technical report and project integration |
 
 > This document proposes a division of responsibilities based on the existing project implementation. The team should confirm the names and assignments before using it as a record of individual contributions.
 
@@ -28,7 +28,7 @@ The selected configuration in the existing project is **Linear SVM + TF-IDF**. T
 
 ## 3. Individual Responsibilities and Tasks
 
-### Chhay — Dataset Collection, Inspection and Preparation
+### Song KimleangChhay — Dataset Collection, Inspection and Preparation
 
 **Objective:** Provide clean, correctly labelled training and testing datasets that the other members can use without having to repeat data preparation.
 
@@ -89,7 +89,7 @@ Prepare a reliable dataset while preserving useful email content.
 
 ---
 
-### Seaklang — Feature Extraction, Experiment Setup, Naive Bayes and Logistic Regression
+### Phon Seaklang — Feature Extraction, Experiment Setup, Naive Bayes and Logistic Regression
 
 **Objective:** Build a consistent experiment framework and evaluate the first four model configurations using the training data prepared by Chhay.
 
@@ -152,7 +152,7 @@ Prepare the common experiment setup in the training experiments notebook.
 
 ---
 
-### Sitharath — Linear SVM, Random Forest and Final Model Selection
+### Srey Sitharath — Linear SVM, Random Forest and Final Model Selection
 
 **Objective:** Evaluate the remaining four baseline configurations, compare all eight experiments and select the most suitable model for final training.
 
@@ -211,7 +211,7 @@ Prepare the common experiment setup in the training experiments notebook.
 
 ---
 
-### Punleu — Final Model Training, Testing and Error Analysis
+### Ty Punleu — Final Model Training, Testing and Error Analysis
 
 **Objective:** Train the selected pipeline on all training emails, save it for future predictions and evaluate its performance on unseen test emails.
 
@@ -262,7 +262,7 @@ Prepare the common experiment setup in the training experiments notebook.
 
 ---
 
-### Sotheara — Streamlit Application, Technical Report and Project Integration
+### Sam Sotheara — Streamlit Application, Technical Report and Project Integration
 
 **Objective:** Make the trained model usable through a simple application and bring all members' work together into a clear, reproducible final project.
 
